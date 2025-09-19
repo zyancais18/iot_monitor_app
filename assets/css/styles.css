@@ -1,0 +1,72 @@
+:root{
+  --c1:#503459; /* primario oscuro */
+  --c2:#81638b;
+  --c3:#b695c0;
+  --c4:#dac9df;
+  --c5:#ffffff;
+}
+
+html { scroll-behavior: smooth; }
+
+body{
+  background: linear-gradient(180deg, var(--c4) 0%, #f7f3f9 100%);
+  color: #111; /* texto global más oscuro para mejor legibilidad */
+}
+
+.app-navbar{ background-color: var(--c1); }
+
+.section-alt{ background-color: #f9f6fb; }
+
+.bg-gradient{
+  background: linear-gradient(135deg, var(--c1), var(--c2));
+}
+
+/* Tarjeta glass (ajustada para contraste) */
+.glass{
+  background: rgba(255,255,255,0.7);
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: .75rem;
+  backdrop-filter: blur(6px);
+  color: #111;
+}
+
+.btn-primary{
+  background-color: var(--c2);
+  border-color: var(--c2);
+}
+.btn-primary:hover{
+  background-color: var(--c1);
+  border-color: var(--c1);
+}
+.btn-outline-primary{
+  color: var(--c5);
+  border-color: var(--c5);
+}
+
+.table thead{ background: var(--c4); }
+
+.badge{ font-weight: 600; }
+
+.text-light-200{ color: #e9dff0; }
+.text-light-300{ color: #d4c5dc; }
+
+.app-footer{
+  background: var(--c1);
+  color: var(--c5);
+}
+
+/* ===== Overrides de contraste para el hero ===== */
+#home { color: #111 !important; }
+#home h1, #home p, #home .lead,
+#home .card.glass, #home .card.glass * { color: #111 !important; }
+#home .text-light-200, #home .text-light-300 { color: #333 !important; }
+
+/* ===== Íconos del panel de control ===== */
+.ctl-icon svg{
+  width: 28px;
+  height: 28px;
+  display: inline-block;
+  fill: var(--c1);
+  vertical-align: middle;
+  opacity: 0.9;
+}
